@@ -1,0 +1,21 @@
+{
+  "package_id": "com.fitplan.pro",
+  "name": "FitPlan Pro",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1a1a2e",
+  "background_color": "#1a1a2e",
+  "description": "Fitness planning and calorie tracking app",
+  "host": "fitplan.pro",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "https://example.com/icon.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "signing": {
+    "mode": "manual"
+  }
+}
