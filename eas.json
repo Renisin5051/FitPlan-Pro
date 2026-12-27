@@ -18,6 +18,8 @@
       }
     },
     "production": {
+      "url": "https://github.com/Renisin5051/FitPlan-Pro.git",
+      "gitBranch": "master",
       "android": {
         "buildType": "apk"
       }
